@@ -12,6 +12,14 @@ Creating a fully customized character is easy.
 
 ### Professions
 
+Adding a new Profession to a character is simple. First, navigate to the Compendium tab (above the chat bar) and open the folder called "Professions." After locating your desired Profession, simply drag it on top of the character sheet and drop it. That's it!
+
+#### Purchasing Advances
+
+Now that you have a Profession, purchasing advances is equally straightforward. In your character sheet, under the Tiers tab, you will see a list of all your Professions. Clicking on the row which contains the Profession will expand it, allowing you to see the Profession's traits and drawbacks, as well as the talents and advances you can purchase. Red items indicate an advance that hasn't been purchased yet; simply click on it to purchase said advance. You can right-click on the name of talents, traits and skills to open the respective Item sheets.
+
+When you purchase all possible advances for a given tier, the Profession will lock and you will not be able to modify it unless you uncheck the "Completed" checkbox. 
+
 ### Unique Advances
 
 ### Drawbacks
