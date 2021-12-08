@@ -1,45 +1,45 @@
 # Character Creation
 
-## Step-By-Step
+### Step-By-Step
 
 Creating a fully customized character is easy. 
 
-## Randomized
+### Randomized
 
 \#TO BE IMPLEMENTED
 
 # Tiers
 
-## Professions
+### Professions
 
-## Unique Advances
+### Unique Advances
 
-## Drawbacks
+### Drawbacks
 
-## Talents and Traits
+### Talents and Traits
 
-## Reward Points
+### Reward Points
 
 By default, the system enables automatic tracking of expended Reward Points, meaning you don't have to concern yourself with noting said expenditures yourself, just how many Reward Points you have gained so far. This can be disabled in the system options (Game Settings > Configure Settings > System Settings > Automatically Track Reward Points).
 
 # Trappings
 
-## Weapons
+### Weapons
 
-## Spells
+### Spells
 
-## Encumbrance
+### Encumbrance
 
 By default, the system enables the Abstracted Encumbrance rule from pg. 227 of the Zweihänder Core Rulebook. This can be disabled in the system options (Game Settings > Configure Settings > System Settings > Abstracted Encumbrance).
 
 # Afflictions
 
-## Conditions
+### Conditions
 
-## Injuries
+### Injuries
 
-## Diseases
+### Diseases
 
-## Disorders
+### Disorders
 
 
