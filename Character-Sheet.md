@@ -22,7 +22,11 @@ Now that you have a Profession, purchasing advances is equally straightforward. 
 
 ![](https://i.imgur.com/nq31Lmz.png)
 
+
 You can right-click on the name of talents, traits and skills to open the respective Item sheets.
+
+![](https://i.imgur.com/SAY5AQV.gif)
+
 
 When you purchase all possible advances for a given tier, the Profession will lock and you will not be able to modify it unless you uncheck the "Completed" checkbox. 
 
